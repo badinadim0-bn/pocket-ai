@@ -1,0 +1,14 @@
+{
+  "name": "pocket-ai-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple responsive AI chat assistant with saved conversations",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^5.12.2"
+  }
+}
